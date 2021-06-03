@@ -5,4 +5,4 @@ This page contains more information about YBKChart.
 <br>
 
 ## Chart List
-- Pie Chart
+- [Pie Chart](https://github.com/YunByungKwan/YBKChart/wiki/Pie-Chart)
