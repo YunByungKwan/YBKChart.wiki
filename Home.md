@@ -4,9 +4,10 @@ This page contains more information about YBKChart.
 <br>
 <br>
 
-<B>Chart List</B>
+### Types of charts
 - [Pie Chart](https://github.com/YunByungKwan/YBKChart/wiki/Pie-Chart)
 
 <br>
 
-<B>[:fire: AndroidTest](https://github.com/YunByungKwan/YBKChart/wiki/AndroidTest-for-YBKChart)</B>
+### AndroidTest
+You can see <B>[:fire: the AndroidTests](https://github.com/YunByungKwan/YBKChart/wiki/AndroidTest-for-YBKChart)</B>.<br>
