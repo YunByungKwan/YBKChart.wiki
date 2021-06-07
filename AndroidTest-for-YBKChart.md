@@ -4,7 +4,7 @@ I did AndroidTest on my device through helper functions as below.<br>
 <br>
 <b>Testing library</b>: Espresso<br>
 
-### Test Case (0/34)
+### Test Case (19/34)
 |Test name|Result|
 |:---|:---:|
 |fun should_be_divided_into_1_equally()|X|
@@ -12,29 +12,29 @@ I did AndroidTest on my device through helper functions as below.<br>
 |fun should_be_divided_into_10_equally()|X|
 |fun should_be_divided_into_100_equally()|X|
 |fun should_be_divided_into_1000_equally()|X|
-|fun should_turn_red_PieChart_top_face()|X|
-|fun should_turn_blue_PieChart_top_face()|X|
-|fun should_turn_green_PieChart_top_face()|X|
-|fun should_turn_red_PieChart_side_face() |X|
-|fun should_turn_blue_PieChart_side_face()|X|
-|fun should_turn_green_PieChart_side_face()|X|
-|fun should_be_1_PieChart_border_width()|X|
-|fun should_be_5_PieChart_border_width()|X|
-|fun should_be_10_PieChart_border_width()|X|
+|fun should_turn_red_PieChart_top_face()|O|
+|fun should_turn_blue_PieChart_top_face()|O|
+|fun should_turn_green_PieChart_top_face()|O|
+|fun should_turn_red_PieChart_side_face() |O|
+|fun should_turn_blue_PieChart_side_face()|O|
+|fun should_turn_green_PieChart_side_face()|O|
+|fun should_be_1_PieChart_border_width()|O|
+|fun should_be_5_PieChart_border_width()|O|
+|fun should_be_10_PieChart_border_width()|O|
 |fun should_be_1000_PieChart_border_width()|X|
 |fun should_be_throw_exception_<br>when_PieChart_border_width_set_negative()|X|
-|fun should_turn_red_PieChart_border()|X|
-|fun should_turn_green_PieChart_border() |X|
-|fun should_turn_blue_PieChart_border()|X|
-|fun should_be_changed_1_text_size()|X|
-|fun should_be_changed_5_text_size()|X|
-|fun should_be_changed_10_text_size()|X|
-|fun should_be_changed_20_text_size() |X|
+|fun should_turn_red_PieChart_border()|O|
+|fun should_turn_green_PieChart_border() |O|
+|fun should_turn_blue_PieChart_border()|O|
+|fun should_be_changed_1_text_size()|O|
+|fun should_be_changed_5_text_size()|O|
+|fun should_be_changed_10_text_size()|O|
+|fun should_be_changed_20_text_size() |O|
 |fun should_be_changed_100_text_size()|X|
 |fun should_be_changed_1000_text_size()|X|
-|fun should_turn_red_text_color()|X|
-|fun should_turn_green_text_color() |X|
-|fun should_turn_blue_text_color()|X|
+|fun should_turn_red_text_color()|O|
+|fun should_turn_green_text_color() |O|
+|fun should_turn_blue_text_color()|O|
 |fun should_be_1_PieChart_height() |X|
 |fun should_be_5_PieChart_height()|X|
 |fun should_be_10_PieChart_height()|X|
