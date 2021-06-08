@@ -1,5 +1,3 @@
-# AndroidTest for YBKChart
-
 I did AndroidTest on my device through helper functions as below.<br>
 <br>
 <b>Testing library</b>: Espresso<br>
