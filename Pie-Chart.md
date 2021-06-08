@@ -1,4 +1,3 @@
-# Pie Chart
 This page describes the usage and principles of the PieChart.<br>
 <img src="https://user-images.githubusercontent.com/51109517/120685984-75e8b900-c4db-11eb-90be-e490c33fdea5.jpg" width=300 height=300/>
 <br>
